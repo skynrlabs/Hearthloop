@@ -21,7 +21,6 @@
   <a href="https://github.com/skynrlabs/Hearthloop/issues/new/choose">Report a bug</a>
 </p>
 
-![A Hearthloop scene, looping](docs/loop.gif)
 
 ## What is Hearthloop?
 

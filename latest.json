@@ -1,5 +1,5 @@
 {
-  "version": "2.0.0",
-  "notes": "Hearthloop 2: twelve new effects, shape and turn any effect, YouTube Shorts, and play the animation right on the picture.",
+  "version": "2.0.1",
+  "notes": "Hearthloop 2.0.1: fits smaller screens, offers to download ffmpeg as soon as it opens, and the Fit button works after zooming in.",
   "url": "https://skynrlabs.itch.io/hearthloop"
 }

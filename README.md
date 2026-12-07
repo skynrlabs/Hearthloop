@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://skynrlabs.itch.io/hearthloop"><img src="https://img.shields.io/badge/itch.io-%2414.99%20%C2%B7%20free%20demo-FA5C5C?logo=itchdotio&logoColor=white" alt="itch.io: $14.99, free demo"></a>
   <img src="https://img.shields.io/badge/version-2.0.1-E8A33D" alt="Version 2.0.1">
-  <img src="https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-0078D6" alt="Windows 10 and 11">
+  <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS-0078D6" alt="Windows and macOS">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-proprietary-555555" alt="Proprietary licence"></a>
 </p>
 
@@ -34,6 +34,7 @@ It's made for ambient, lofi and jazz channels that publish one- and two-hour vid
 
 - **Free for everyone who bought Hearthloop 1.x.** Download it from itch.io and install it over your current version.
 - **Rebuilt from the ground up:** faster, smaller, and no Python needed. Your 1.x projects open and render the same way.
+- **Now on Mac too:** one download for Apple Silicon and Intel Macs, signed and notarized by Apple.
 - **Shape any effect to fit your picture.** Drag its corners, turn it to any angle, and double-click an edge to add more points, so curtains sway around a chair and frost creeps in around the window frame.
 - **Glass panes:** draw your window panes once, and rain, snow and frost stay on the glass while the room stays clear.
 - **New effects:** neon signs, windows lighting up across a city, frost and steam on glass, curtain breeze, a breathing cat or dog, smoke wisps from a mug, swinging lanterns, screen glow, car headlights and plane lights.
@@ -73,7 +74,7 @@ A **Song library** tags every song you make by theme and fills each new video's 
 
 ## 🛒 Getting Hearthloop
 
-Hearthloop is a Windows app, sold on [itch.io](https://skynrlabs.itch.io/hearthloop).
+Hearthloop runs on Windows and Mac, and is sold on [itch.io](https://skynrlabs.itch.io/hearthloop). One purchase includes both.
 
 - **$14.99 USD, one time.** No subscription, no watermark, no limits on video length, up to 4K.
 - **Free updates.** Hearthloop 2 is a free update for everyone who bought 1.x, and every 2.x update is free too, including new effects as they're added. Hearthloop tells you when a new version is out.
@@ -81,17 +82,27 @@ Hearthloop is a Windows app, sold on [itch.io](https://skynrlabs.itch.io/hearthl
 - **Try it free first.** The free demo is the whole app: every effect, Auto-detect, the music and ambience tools and unlimited previews. Finished demo videos stop at 10 minutes, go up to 1080p and have a small "Made with Hearthloop" watermark. Installing the full version over the demo keeps your projects, settings and song library.
 - **All sales are final**, so please try the demo and check the requirements below before buying.
 
-**System requirements:** Windows 10 or 11 (64-bit); 8 GB of RAM or more recommended; plenty of free disk space for renders (about 20 GB free is a safe amount for a 2-hour 1080p video); an internet connection once, the first time it runs, to download ffmpeg.
+**System requirements:** Windows 10 or 11 (64-bit), or macOS 11 Big Sur or newer (Apple Silicon or Intel); 8 GB of RAM or more recommended; plenty of free disk space for renders (about 20 GB free is a safe amount for a 2-hour 1080p video); an internet connection once, the first time it runs, to download ffmpeg.
 
 ## 📥 Installing
 
+**Windows**
+
 1. Download the installer (or the free demo) from [itch.io](https://skynrlabs.itch.io/hearthloop).
 2. Run it and click through. No admin rights needed.
-3. Open **Hearthloop** from the Start menu. The first time, it offers to download **ffmpeg** (the free video tool it uses) from its official publisher. Already have ffmpeg? Choose **I have it...**.
+3. Open **Hearthloop** from the Start menu.
 
 > Windows may show **"Windows protected your PC"** because the installer isn't code-signed yet. Click **More info → Run anyway**.
 
-To update, download and run the newer installer; your projects, settings and song library are kept.
+**Mac**
+
+1. Download the Mac version (`.dmg`, or the free demo) from [itch.io](https://skynrlabs.itch.io/hearthloop). It runs on both Apple Silicon and Intel Macs.
+2. Open the `.dmg` and drag **Hearthloop** onto **Applications**.
+3. Open **Hearthloop** from Applications or Launchpad. It's signed and notarized by Apple, so it opens without a warning.
+
+**The first time it opens**, it offers to download **ffmpeg** (the free video tool it uses) from its official publisher. Already have ffmpeg? Choose **I have it...**.
+
+To update, download the newer version and install it the same way; your projects, settings and song library are kept.
 
 ---
 
@@ -134,7 +145,7 @@ Song titles come from each file's title tag, or from the file name with leading 
 | Problem | Fix |
 |---|---|
 | **"Windows protected your PC"** when installing | The installer isn't code-signed yet. Click **More info → Run anyway**. |
-| ffmpeg won't download | Check your internet connection and try **Settings → Download ffmpeg...** again, or install it yourself (`winget install Gyan.FFmpeg`) and choose **Settings → Set ffmpeg folder...**. |
+| ffmpeg won't download | Check your internet connection and try **Settings → Download ffmpeg...** again, or install it yourself (on Windows, `winget install Gyan.FFmpeg`; on a Mac, `brew install ffmpeg`, which Hearthloop finds by itself) and choose **Settings → Set ffmpeg folder...**. |
 | Rendering stops partway | Usually free disk space: a 2-hour 1080p video needs about 20 GB free while it renders. |
 | Falling snow or rain shows up inside the room | Add a **Glass pane** for each pane of the window and drag its corners onto the glass. Draw a **Keep clear** area over lamps or plants in front of the window. |
 | An effect covers something it shouldn't | Double-click the effect's edge to add points and drag them around it. |
